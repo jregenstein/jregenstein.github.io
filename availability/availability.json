@@ -5,12 +5,7 @@
   },
   "days": [
     {
-      "busy": [
-        {
-          "end": "19:00",
-          "start": "16:00"
-        }
-      ],
+      "busy": [],
       "date": "2026-12-08",
       "reserve": false
     },
@@ -230,7 +225,7 @@
       "reserve": false
     }
   ],
-  "generated_at": "2026-12-08T23:00:31+00:00",
+  "generated_at": "2026-12-09T02:01:16+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
