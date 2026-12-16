@@ -8,35 +8,41 @@
       "busy": [
         {
           "end": "19:00",
-          "start": "18:30"
+          "start": "12:00"
         }
       ],
       "date": "2026-12-16",
       "reserve": false
     },
     {
-      "busy": [],
+      "busy": [
+        {
+          "end": "19:00",
+          "start": "07:00"
+        }
+      ],
       "date": "2026-12-17",
-      "reserve": true
+      "reserve": false
     },
     {
       "busy": [
         {
-          "end": "13:00",
-          "start": "07:30"
-        },
-        {
           "end": "19:00",
-          "start": "18:00"
+          "start": "07:00"
         }
       ],
       "date": "2026-12-18",
-      "reserve": true
+      "reserve": false
     },
     {
-      "busy": [],
+      "busy": [
+        {
+          "end": "13:15",
+          "start": "07:00"
+        }
+      ],
       "date": "2026-12-19",
-      "reserve": true
+      "reserve": false
     },
     {
       "busy": [],
@@ -238,7 +244,7 @@
       "reserve": false
     }
   ],
-  "generated_at": "2026-12-16T23:05:10+00:00",
+  "generated_at": "2026-12-16T23:40:21+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
