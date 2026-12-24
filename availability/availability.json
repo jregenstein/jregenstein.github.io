@@ -6,11 +6,6 @@
   "days": [
     {
       "busy": [],
-      "date": "2026-12-23",
-      "reserve": false
-    },
-    {
-      "busy": [],
       "date": "2026-12-24",
       "reserve": true
     },
@@ -223,9 +218,19 @@
       ],
       "date": "2027-01-19",
       "reserve": false
+    },
+    {
+      "busy": [
+        {
+          "end": "19:00",
+          "start": "18:30"
+        }
+      ],
+      "date": "2027-01-20",
+      "reserve": false
     }
   ],
-  "generated_at": "2026-12-24T07:03:33+00:00",
+  "generated_at": "2026-12-24T08:03:47+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
