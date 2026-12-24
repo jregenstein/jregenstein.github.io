@@ -82,7 +82,7 @@
         }
       ],
       "date": "2027-01-01",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -92,7 +92,7 @@
         }
       ],
       "date": "2027-01-02",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -102,7 +102,7 @@
         }
       ],
       "date": "2027-01-03",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
@@ -127,12 +127,12 @@
         }
       ],
       "date": "2027-01-06",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
       "date": "2027-01-07",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -142,12 +142,12 @@
         }
       ],
       "date": "2027-01-08",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
       "date": "2027-01-09",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -157,7 +157,7 @@
         }
       ],
       "date": "2027-01-10",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -192,7 +192,7 @@
     {
       "busy": [],
       "date": "2027-01-14",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -202,22 +202,22 @@
         }
       ],
       "date": "2027-01-15",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
       "date": "2027-01-16",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
       "date": "2027-01-17",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [],
       "date": "2027-01-18",
-      "reserve": false
+      "reserve": true
     },
     {
       "busy": [
@@ -230,7 +230,7 @@
       "reserve": false
     }
   ],
-  "generated_at": "2026-12-23T23:01:38+00:00",
+  "generated_at": "2026-12-24T04:17:50+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
