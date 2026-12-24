@@ -7,7 +7,7 @@
     {
       "busy": [],
       "date": "2026-12-24",
-      "reserve": true
+      "reserve": false
     },
     {
       "busy": [
@@ -230,7 +230,7 @@
       "reserve": false
     }
   ],
-  "generated_at": "2026-12-24T08:03:47+00:00",
+  "generated_at": "2026-12-24T23:02:12+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
