@@ -16,7 +16,7 @@
         }
       ],
       "date": "2026-12-30",
-      "reserve": true
+      "reserve": false
     },
     {
       "busy": [],
@@ -234,7 +234,7 @@
       "reserve": false
     }
   ],
-  "generated_at": "2026-12-30T22:45:45+00:00",
+  "generated_at": "2026-12-30T23:00:50+00:00",
   "teaching_window": {
     "end": "19:00",
     "start": "07:00"
